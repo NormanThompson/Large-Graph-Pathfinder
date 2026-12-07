@@ -44,3 +44,4 @@ inputs/*.q
 
 ### Large query files (see exGraph/ for a small example) ###
 inputs/
+example_graph.json
